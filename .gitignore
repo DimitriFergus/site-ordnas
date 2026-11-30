@@ -1,0 +1,18 @@
+# so entram os arquivos usados pelo site
+/*
+!/index.html
+!/.gitignore
+!/assets/
+/assets/*
+!/assets/emblema-ordnas.webp
+!/assets/equipe-igo.webp
+!/assets/equipe-lucio.webp
+!/assets/equipe-nubia.webp
+!/assets/equipe-sandro.webp
+!/assets/favicon-180.png
+!/assets/favicon-32.png
+!/assets/favicon-64.png
+!/assets/logo-h-azul.webp
+!/assets/logo-h-branco.webp
+!/assets/logo-v-azul.webp
+!/assets/og-ordnas.jpg
